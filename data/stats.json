@@ -1,25 +1,25 @@
 {
-  "runAt": "2026-11-28T11:40:58+00:00",
+  "runAt": "2026-11-29T11:52:31+00:00",
   "source": "outoutbid.lol directory API (CC BY 4.0)",
-  "apiGeneratedAt": "2026-11-28T11:40:59.159Z",
-  "boardsTotal": 533,
-  "boardsMeasured": 317,
-  "cloneMeasured": 316,
-  "claimedTotalUsd": 838373.75,
-  "cloneTotalUsd": 568901.84,
-  "originalCollectedUsd": 269471.91,
-  "originalShare": 0.3214,
-  "cloneMedianUsd": 20.11,
-  "top10CloneShareOfCloneMoney": 0.9473,
+  "apiGeneratedAt": "2026-11-29T11:52:31.598Z",
+  "boardsTotal": 518,
+  "boardsMeasured": 311,
+  "cloneMeasured": 310,
+  "claimedTotalUsd": 837247.61,
+  "cloneTotalUsd": 567702.9,
+  "originalCollectedUsd": 269544.71,
+  "originalShare": 0.3219,
+  "cloneMedianUsd": 20.51,
+  "top10CloneShareOfCloneMoney": 0.9493,
   "categories": {
-    "Websites & products": 258,
-    "AI tools & agents": 76,
-    "X accounts": 68,
-    "Ads & billboards": 40,
-    "Crypto & tokens": 29,
-    "Games & clips": 27,
+    "Websites & products": 249,
+    "AI tools & agents": 75,
+    "X accounts": 67,
+    "Ads & billboards": 39,
+    "Crypto & tokens": 28,
+    "Games & clips": 26,
     "Regional & other currencies": 20,
-    "Directories of bid sites": 15
+    "Directories of bid sites": 14
   },
   "top10Boards": [
     {
@@ -30,7 +30,7 @@
     {
       "host": "outbid.lol",
       "name": "outbid.lol",
-      "claimed": "$269,471.91"
+      "claimed": "$269,544.71"
     },
     {
       "host": "lamborghini.lol",
@@ -90,35 +90,35 @@
     "highestBidHost": null
   },
   "entrySimulator": {
-    "measuredClones": 316,
-    "meanUsd": 1800.32,
-    "medianUsd": 20.11,
+    "measuredClones": 310,
+    "meanUsd": 1831.3,
+    "medianUsd": 20.51,
     "percentiles": {
-      "p25": 3.75,
-      "p50": 20.11,
-      "p75": 77.91,
-      "p90": 288.5,
-      "p95": 964.75,
-      "p99": 6402.9
+      "p25": 3.0,
+      "p50": 20.51,
+      "p75": 79.31,
+      "p90": 279.3,
+      "p95": 939.25,
+      "p99": 6431.34
     },
-    "shareOver100": 0.2184,
-    "shareOver1000": 0.0475,
-    "shareExactlyZero": 0.1171,
+    "shareOver100": 0.2129,
+    "shareOver1000": 0.0484,
+    "shareExactlyZero": 0.1194,
     "bottomHalfShareOfMoney": 0.0016,
-    "top10ShareOfCloneMoney": 0.9473,
+    "top10ShareOfCloneMoney": 0.9493,
     "bestCategoryByMedian": {
       "name": "Directories of bid sites",
-      "medianUsd": 200.0,
-      "hitRateOver100": 0.625
+      "medianUsd": 123.5,
+      "hitRateOver100": 0.5
     },
     "categoryMedians": {
-      "Directories of bid sites": 200.0,
+      "Directories of bid sites": 123.5,
       "Regional & other currencies": 37.72,
       "AI tools & agents": 34.0,
       "Ads & billboards": 25.0,
-      "Websites & products": 22.13,
+      "Websites & products": 22.27,
       "X accounts": 15.0,
-      "Crypto & tokens": 8.5,
+      "Crypto & tokens": 7.0,
       "Games & clips": 5.0
     }
   },
