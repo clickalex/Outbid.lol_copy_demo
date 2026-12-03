@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-01T20:57:57+00:00",
+  "runAt": "2026-12-03T02:08:43+00:00",
   "source": "outoutbid.lol directory API (CC BY 4.0)",
-  "apiGeneratedAt": "2026-12-01T20:57:57.465Z",
+  "apiGeneratedAt": "2026-12-03T02:08:43.828Z",
   "boardsTotal": 518,
   "boardsMeasured": 313,
   "cloneMeasured": 312,
-  "claimedTotalUsd": 1107221.87,
-  "cloneTotalUsd": 837643.56,
-  "originalCollectedUsd": 269578.31,
-  "originalShare": 0.2435,
+  "claimedTotalUsd": 1107162.4,
+  "cloneTotalUsd": 837473.09,
+  "originalCollectedUsd": 269689.31,
+  "originalShare": 0.2436,
   "cloneMedianUsd": 21.0,
-  "top10CloneShareOfCloneMoney": 0.9619,
+  "top10CloneShareOfCloneMoney": 0.9621,
   "categories": {
     "Websites & products": 249,
     "AI tools & agents": 75,
@@ -30,7 +30,7 @@
     {
       "host": "outbid.lol",
       "name": "outbid.lol",
-      "claimed": "$269,578.31"
+      "claimed": "$269,689.31"
     },
     {
       "host": "biddir.lol",
@@ -91,21 +91,21 @@
   },
   "entrySimulator": {
     "measuredClones": 312,
-    "meanUsd": 2684.76,
+    "meanUsd": 2684.21,
     "medianUsd": 21.0,
     "percentiles": {
       "p25": 4.75,
       "p50": 21.0,
       "p75": 81.25,
-      "p90": 365.7,
-      "p95": 1011.25,
+      "p90": 362.1,
+      "p95": 996.4,
       "p99": 18516.14
     },
     "shareOver100": 0.2179,
     "shareOver1000": 0.0513,
     "shareExactlyZero": 0.1122,
     "bottomHalfShareOfMoney": 0.0012,
-    "top10ShareOfCloneMoney": 0.9619,
+    "top10ShareOfCloneMoney": 0.9621,
     "bestCategoryByMedian": {
       "name": "Directories of bid sites",
       "medianUsd": 200.0,
@@ -113,7 +113,7 @@
     },
     "categoryMedians": {
       "Directories of bid sites": 200.0,
-      "Regional & other currencies": 37.77,
+      "Regional & other currencies": 37.79,
       "AI tools & agents": 34.0,
       "Ads & billboards": 25.0,
       "Websites & products": 23.6,
