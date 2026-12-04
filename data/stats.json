@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-03T02:08:43+00:00",
+  "runAt": "2026-12-04T04:12:06+00:00",
   "source": "outoutbid.lol directory API (CC BY 4.0)",
-  "apiGeneratedAt": "2026-12-03T02:08:43.828Z",
+  "apiGeneratedAt": "2026-12-04T04:12:07.086Z",
   "boardsTotal": 518,
-  "boardsMeasured": 313,
-  "cloneMeasured": 312,
-  "claimedTotalUsd": 1107162.4,
-  "cloneTotalUsd": 837473.09,
-  "originalCollectedUsd": 269689.31,
-  "originalShare": 0.2436,
+  "boardsMeasured": 312,
+  "cloneMeasured": 311,
+  "claimedTotalUsd": 1106761.49,
+  "cloneTotalUsd": 837057.18,
+  "originalCollectedUsd": 269704.31,
+  "originalShare": 0.2437,
   "cloneMedianUsd": 21.0,
-  "top10CloneShareOfCloneMoney": 0.9621,
+  "top10CloneShareOfCloneMoney": 0.9626,
   "categories": {
     "Websites & products": 249,
     "AI tools & agents": 75,
@@ -30,7 +30,7 @@
     {
       "host": "outbid.lol",
       "name": "outbid.lol",
-      "claimed": "$269,689.31"
+      "claimed": "$269,704.31"
     },
     {
       "host": "biddir.lol",
@@ -90,22 +90,22 @@
     "highestBidHost": null
   },
   "entrySimulator": {
-    "measuredClones": 312,
-    "meanUsd": 2684.21,
+    "measuredClones": 311,
+    "meanUsd": 2691.5,
     "medianUsd": 21.0,
     "percentiles": {
-      "p25": 4.75,
+      "p25": 4.5,
       "p50": 21.0,
-      "p75": 81.25,
-      "p90": 362.1,
-      "p95": 996.4,
-      "p99": 18516.14
+      "p75": 80.5,
+      "p90": 300.0,
+      "p95": 1000.0,
+      "p99": 18651.45
     },
-    "shareOver100": 0.2179,
-    "shareOver1000": 0.0513,
-    "shareExactlyZero": 0.1122,
-    "bottomHalfShareOfMoney": 0.0012,
-    "top10ShareOfCloneMoney": 0.9621,
+    "shareOver100": 0.2154,
+    "shareOver1000": 0.0514,
+    "shareExactlyZero": 0.1125,
+    "bottomHalfShareOfMoney": 0.0011,
+    "top10ShareOfCloneMoney": 0.9626,
     "bestCategoryByMedian": {
       "name": "Directories of bid sites",
       "medianUsd": 200.0,
@@ -113,10 +113,10 @@
     },
     "categoryMedians": {
       "Directories of bid sites": 200.0,
-      "Regional & other currencies": 37.79,
+      "Regional & other currencies": 37.73,
       "AI tools & agents": 34.0,
       "Ads & billboards": 25.0,
-      "Websites & products": 23.6,
+      "Websites & products": 23.2,
       "X accounts": 15.0,
       "Crypto & tokens": 8.5,
       "Games & clips": 5.0
