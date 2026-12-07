@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-06T11:49:33+00:00",
+  "runAt": "2026-12-07T13:16:32+00:00",
   "source": "outoutbid.lol directory API (CC BY 4.0)",
-  "apiGeneratedAt": "2026-12-06T11:49:33.665Z",
+  "apiGeneratedAt": "2026-12-07T13:16:32.939Z",
   "boardsTotal": 506,
   "boardsMeasured": 308,
   "cloneMeasured": 307,
-  "claimedTotalUsd": 840482.82,
-  "cloneTotalUsd": 570725.51,
-  "originalCollectedUsd": 269757.31,
+  "claimedTotalUsd": 840515.8,
+  "cloneTotalUsd": 570748.49,
+  "originalCollectedUsd": 269767.31,
   "originalShare": 0.321,
   "cloneMedianUsd": 21.0,
-  "top10CloneShareOfCloneMoney": 0.9478,
+  "top10CloneShareOfCloneMoney": 0.9477,
   "categories": {
     "Websites & products": 241,
     "AI tools & agents": 74,
@@ -30,7 +30,7 @@
     {
       "host": "outbid.lol",
       "name": "outbid.lol",
-      "claimed": "$269,757.31"
+      "claimed": "$269,767.31"
     },
     {
       "host": "lamborghini.lol",
@@ -91,21 +91,21 @@
   },
   "entrySimulator": {
     "measuredClones": 307,
-    "meanUsd": 1859.04,
+    "meanUsd": 1859.12,
     "medianUsd": 21.0,
     "percentiles": {
       "p25": 4.5,
       "p50": 21.0,
-      "p75": 87.0,
+      "p75": 88.5,
       "p90": 352.8,
       "p95": 966.1,
       "p99": 6445.56
     },
-    "shareOver100": 0.2248,
+    "shareOver100": 0.228,
     "shareOver1000": 0.0489,
     "shareExactlyZero": 0.1107,
     "bottomHalfShareOfMoney": 0.0017,
-    "top10ShareOfCloneMoney": 0.9478,
+    "top10ShareOfCloneMoney": 0.9477,
     "bestCategoryByMedian": {
       "name": "Directories of bid sites",
       "medianUsd": 200.0,
@@ -113,7 +113,7 @@
     },
     "categoryMedians": {
       "Directories of bid sites": 200.0,
-      "Regional & other currencies": 37.73,
+      "Regional & other currencies": 37.72,
       "AI tools & agents": 35.0,
       "Ads & billboards": 26.0,
       "Websites & products": 23.1,
