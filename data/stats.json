@@ -1,18 +1,18 @@
 {
-  "runAt": "2026-12-14T19:05:46+00:00",
+  "runAt": "2026-12-15T22:59:22+00:00",
   "source": "outoutbid.lol directory API (CC BY 4.0)",
-  "apiGeneratedAt": "2026-12-14T19:05:46.729Z",
-  "boardsTotal": 492,
+  "apiGeneratedAt": "2026-12-15T22:59:23.174Z",
+  "boardsTotal": 493,
   "boardsMeasured": 300,
   "cloneMeasured": 299,
-  "claimedTotalUsd": 839698.06,
-  "cloneTotalUsd": 569803.55,
-  "originalCollectedUsd": 269894.51,
-  "originalShare": 0.3214,
+  "claimedTotalUsd": 842183.41,
+  "cloneTotalUsd": 572268.9,
+  "originalCollectedUsd": 269914.51,
+  "originalShare": 0.3205,
   "cloneMedianUsd": 21.0,
-  "top10CloneShareOfCloneMoney": 0.9493,
+  "top10CloneShareOfCloneMoney": 0.9463,
   "categories": {
-    "Websites & products": 238,
+    "Websites & products": 239,
     "AI tools & agents": 73,
     "X accounts": 63,
     "Ads & billboards": 38,
@@ -30,7 +30,7 @@
     {
       "host": "outbid.lol",
       "name": "outbid.lol",
-      "claimed": "$269,894.51"
+      "claimed": "$269,914.51"
     },
     {
       "host": "lamborghini.lol",
@@ -63,14 +63,14 @@
       "claimed": "~$4,395"
     },
     {
+      "host": "biddir.lol",
+      "name": "BidDir",
+      "claimed": "$3,114"
+    },
+    {
       "host": "topapp.lol",
       "name": "topapp.lol",
       "claimed": "$2,912"
-    },
-    {
-      "host": "socials.win",
-      "name": "Socials.win",
-      "claimed": "$2,774"
     }
   ],
   "primarySite": {
@@ -91,21 +91,21 @@
   },
   "entrySimulator": {
     "measuredClones": 299,
-    "meanUsd": 1905.7,
+    "meanUsd": 1913.94,
     "medianUsd": 21.0,
     "percentiles": {
       "p25": 5.0,
       "p50": 21.0,
-      "p75": 89.06,
+      "p75": 88.59,
       "p90": 343.4,
-      "p95": 1036.4,
+      "p95": 1071.9,
       "p99": 6740.69
     },
     "shareOver100": 0.2308,
-    "shareOver1000": 0.0535,
+    "shareOver1000": 0.0569,
     "shareExactlyZero": 0.1037,
     "bottomHalfShareOfMoney": 0.0017,
-    "top10ShareOfCloneMoney": 0.9493,
+    "top10ShareOfCloneMoney": 0.9463,
     "bestCategoryByMedian": {
       "name": "Directories of bid sites",
       "medianUsd": 200.0,
@@ -114,7 +114,7 @@
     "categoryMedians": {
       "Directories of bid sites": 200.0,
       "AI tools & agents": 38.0,
-      "Regional & other currencies": 35.91,
+      "Regional & other currencies": 35.72,
       "Ads & billboards": 25.5,
       "Websites & products": 23.2,
       "X accounts": 15.0,
