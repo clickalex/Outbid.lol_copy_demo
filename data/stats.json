@@ -1,15 +1,15 @@
 {
-  "runAt": "2026-12-15T22:59:22+00:00",
+  "runAt": "2026-12-16T14:18:04+00:00",
   "source": "outoutbid.lol directory API (CC BY 4.0)",
-  "apiGeneratedAt": "2026-12-15T22:59:23.174Z",
+  "apiGeneratedAt": "2026-12-16T14:18:04.724Z",
   "boardsTotal": 493,
-  "boardsMeasured": 300,
-  "cloneMeasured": 299,
-  "claimedTotalUsd": 842183.41,
-  "cloneTotalUsd": 572268.9,
+  "boardsMeasured": 299,
+  "cloneMeasured": 298,
+  "claimedTotalUsd": 842177.65,
+  "cloneTotalUsd": 572263.14,
   "originalCollectedUsd": 269914.51,
   "originalShare": 0.3205,
-  "cloneMedianUsd": 21.0,
+  "cloneMedianUsd": 21.5,
   "top10CloneShareOfCloneMoney": 0.9463,
   "categories": {
     "Websites & products": 239,
@@ -90,20 +90,20 @@
     "highestBidHost": null
   },
   "entrySimulator": {
-    "measuredClones": 299,
-    "meanUsd": 1913.94,
-    "medianUsd": 21.0,
+    "measuredClones": 298,
+    "meanUsd": 1920.35,
+    "medianUsd": 21.5,
     "percentiles": {
       "p25": 5.0,
-      "p50": 21.0,
-      "p75": 88.59,
-      "p90": 343.4,
-      "p95": 1071.9,
-      "p99": 6740.69
+      "p50": 21.5,
+      "p75": 90.25,
+      "p90": 344.1,
+      "p95": 1089.4,
+      "p99": 6876.03
     },
-    "shareOver100": 0.2308,
-    "shareOver1000": 0.0569,
-    "shareExactlyZero": 0.1037,
+    "shareOver100": 0.2315,
+    "shareOver1000": 0.057,
+    "shareExactlyZero": 0.104,
     "bottomHalfShareOfMoney": 0.0017,
     "top10ShareOfCloneMoney": 0.9463,
     "bestCategoryByMedian": {
@@ -114,9 +114,9 @@
     "categoryMedians": {
       "Directories of bid sites": 200.0,
       "AI tools & agents": 38.0,
-      "Regional & other currencies": 35.72,
+      "Regional & other currencies": 35.78,
       "Ads & billboards": 25.5,
-      "Websites & products": 23.2,
+      "Websites & products": 23.6,
       "X accounts": 15.0,
       "Crypto & tokens": 7.0,
       "Games & clips": 7.0
