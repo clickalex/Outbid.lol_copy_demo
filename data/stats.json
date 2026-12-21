@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-20T09:17:53+00:00",
+  "runAt": "2026-12-21T10:28:47+00:00",
   "source": "outoutbid.lol directory API (CC BY 4.0)",
-  "apiGeneratedAt": "2026-12-20T09:17:53.523Z",
+  "apiGeneratedAt": "2026-12-21T10:28:48.198Z",
   "boardsTotal": 489,
-  "boardsMeasured": 287,
-  "cloneMeasured": 286,
-  "claimedTotalUsd": 834554.55,
-  "cloneTotalUsd": 564578.64,
-  "originalCollectedUsd": 269975.91,
-  "originalShare": 0.3235,
+  "boardsMeasured": 288,
+  "cloneMeasured": 287,
+  "claimedTotalUsd": 835640.21,
+  "cloneTotalUsd": 565583.9,
+  "originalCollectedUsd": 270056.31,
+  "originalShare": 0.3232,
   "cloneMedianUsd": 21.0,
-  "top10CloneShareOfCloneMoney": 0.9545,
+  "top10CloneShareOfCloneMoney": 0.9528,
   "categories": {
     "Websites & products": 240,
     "AI tools & agents": 73,
@@ -30,7 +30,7 @@
     {
       "host": "outbid.lol",
       "name": "outbid.lol",
-      "claimed": "$269,975.91"
+      "claimed": "$270,056.31"
     },
     {
       "host": "lamborghini.lol",
@@ -90,31 +90,31 @@
     "highestBidHost": null
   },
   "entrySimulator": {
-    "measuredClones": 286,
-    "meanUsd": 1974.05,
+    "measuredClones": 287,
+    "meanUsd": 1970.68,
     "medianUsd": 21.0,
     "percentiles": {
-      "p25": 4.0,
+      "p25": 4.5,
       "p50": 21.0,
-      "p75": 86.75,
-      "p90": 288.5,
-      "p95": 941.5,
-      "p99": 8500.17
+      "p75": 89.0,
+      "p90": 316.8,
+      "p95": 966.1,
+      "p99": 8364.83
     },
-    "shareOver100": 0.2273,
-    "shareOver1000": 0.049,
-    "shareExactlyZero": 0.1119,
+    "shareOver100": 0.23,
+    "shareOver1000": 0.0488,
+    "shareExactlyZero": 0.1115,
     "bottomHalfShareOfMoney": 0.0016,
-    "top10ShareOfCloneMoney": 0.9545,
+    "top10ShareOfCloneMoney": 0.9528,
     "bestCategoryByMedian": {
       "name": "Directories of bid sites",
-      "medianUsd": 149.0,
-      "hitRateOver100": 0.5714
+      "medianUsd": 200.0,
+      "hitRateOver100": 0.625
     },
     "categoryMedians": {
-      "Directories of bid sites": 149.0,
+      "Directories of bid sites": 200.0,
       "AI tools & agents": 65.0,
-      "Regional & other currencies": 35.7,
+      "Regional & other currencies": 35.86,
       "Websites & products": 23.0,
       "Ads & billboards": 19.5,
       "X accounts": 15.5,
