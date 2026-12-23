@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-22T10:07:20+00:00",
+  "runAt": "2026-12-23T09:54:45+00:00",
   "source": "outoutbid.lol directory API (CC BY 4.0)",
-  "apiGeneratedAt": "2026-12-22T10:07:20.820Z",
+  "apiGeneratedAt": "2026-12-23T09:54:46.185Z",
   "boardsTotal": 489,
-  "boardsMeasured": 289,
-  "cloneMeasured": 288,
-  "claimedTotalUsd": 1102318.06,
-  "cloneTotalUsd": 832251.75,
+  "boardsMeasured": 288,
+  "cloneMeasured": 287,
+  "claimedTotalUsd": 834777.03,
+  "cloneTotalUsd": 564710.72,
   "originalCollectedUsd": 270066.31,
-  "originalShare": 0.245,
+  "originalShare": 0.3235,
   "cloneMedianUsd": 21.0,
-  "top10CloneShareOfCloneMoney": 0.9657,
+  "top10CloneShareOfCloneMoney": 0.9543,
   "categories": {
     "Websites & products": 240,
     "AI tools & agents": 73,
@@ -31,11 +31,6 @@
       "host": "outbid.lol",
       "name": "outbid.lol",
       "claimed": "$270,066.31"
-    },
-    {
-      "host": "biddir.lol",
-      "name": "BidDir",
-      "claimed": "$267,298"
     },
     {
       "host": "lamborghini.lol",
@@ -71,6 +66,11 @@
       "host": "topapp.lol",
       "name": "topapp.lol",
       "claimed": "$2,912"
+    },
+    {
+      "host": "socials.win",
+      "name": "Socials.win",
+      "claimed": "$2,774"
     }
   ],
   "primarySite": {
@@ -90,32 +90,32 @@
     "highestBidHost": null
   },
   "entrySimulator": {
-    "measuredClones": 288,
-    "meanUsd": 2889.76,
+    "measuredClones": 287,
+    "meanUsd": 1967.63,
     "medianUsd": 21.0,
     "percentiles": {
       "p25": 5.0,
       "p50": 21.0,
-      "p75": 91.0,
-      "p90": 344.1,
-      "p95": 1010.8,
-      "p99": 20653.91
+      "p75": 89.0,
+      "p90": 286.2,
+      "p95": 938.8,
+      "p99": 8364.83
     },
-    "shareOver100": 0.2326,
-    "shareOver1000": 0.0521,
-    "shareExactlyZero": 0.1111,
-    "bottomHalfShareOfMoney": 0.0011,
-    "top10ShareOfCloneMoney": 0.9657,
+    "shareOver100": 0.23,
+    "shareOver1000": 0.0488,
+    "shareExactlyZero": 0.1115,
+    "bottomHalfShareOfMoney": 0.0016,
+    "top10ShareOfCloneMoney": 0.9543,
     "bestCategoryByMedian": {
       "name": "Directories of bid sites",
-      "medianUsd": 200.0,
+      "medianUsd": 128.5,
       "hitRateOver100": 0.625
     },
     "categoryMedians": {
-      "Directories of bid sites": 200.0,
+      "Directories of bid sites": 128.5,
       "AI tools & agents": 65.0,
-      "Regional & other currencies": 35.69,
-      "Websites & products": 23.1,
+      "Regional & other currencies": 35.7,
+      "Websites & products": 23.0,
       "Ads & billboards": 19.5,
       "X accounts": 15.5,
       "Games & clips": 7.0,
